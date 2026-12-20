@@ -22,7 +22,7 @@ def results():
 
 @app.get('/report.pdf')
 def report():
-    return FileResponse('DLTask2.pdf')
+    return FileResponse('DLTask2 final.pdf')
 
 class Drawing(BaseModel):
     pixels:list[Annotated[int,Field(strict=True,ge=0,le=16)]]=Field(min_length=64,max_length=64)
