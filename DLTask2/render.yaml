@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: dltask2
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /scores
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
