@@ -41,14 +41,3 @@ mean macro F1 score during five-fold cross-validation.
 - Compare classification models
 - Understand model selection and suitability
 
-## Technology Stack
-
-- Python
-- Scikit-learn
-- FastAPI
-- HTML, CSS and JavaScript
-- Render
-
-## Author
-
-Samar Nanda
